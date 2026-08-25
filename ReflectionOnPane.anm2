@@ -23,10 +23,8 @@ cbuffer ExposureParams : register(b0) {
     float reserved1;
     float reserved2;
 };
-
 Texture2D exposure_source : register(t0);
 SamplerState exposure_sampler : register(s0);
-
 float4 exposure_gain(float4 position : SV_Position, float2 uv : TEXCOORD) : SV_Target {
     float4 color = exposure_source.Sample(exposure_sampler, uv);
     color.rgb = saturate(color.rgb * exposure_value);
@@ -41,19 +39,15 @@ cbuffer EdgeFadeParams : register(b0) {
     float softness;
     float reserved;
 };
-
 Texture2D source_texture : register(t0);
 SamplerState source_sampler : register(s0);
-
 float4 edge_fade(float4 position : SV_Position, float2 uv : TEXCOORD) : SV_Target {
     float4 color = source_texture.Sample(source_sampler, uv);
     float edge_position = 1.0;
-
     if (direction < 1.5) edge_position = uv.x;
     else if (direction < 2.5) edge_position = 1.0 - uv.x;
     else if (direction < 3.5) edge_position = uv.y;
     else edge_position = 1.0 - uv.y;
-
     float normalized_position = saturate(edge_position / max(fade_range, 0.0001));
     float curve = lerp(0.12, 2.5, 1.0 - softness);
     float mask = pow(normalized_position, curve);
@@ -61,47 +55,15 @@ float4 edge_fade(float4 position : SV_Position, float2 uv : TEXCOORD) : SV_Targe
 }
 ]]
 
-obj.pixelshader(
-    "exposure_gain", "object", "object",
-    { math.max(0, math.min(400, exposure)) / 100, 0, 0, 0 },
-    "copy", "clamp"
-)
-
-obj.effect(
-    "色調補正",
-    "明るさ", 0,
-    "コントラスト", contrast,
-    "色相", hue,
-    "輝度", 200,
-    "彩度", saturation,
-    "ガンマ", gamma
-)
-
-if blur_amount > 0 then
-    obj.effect("ぼかし", "範囲", blur_amount)
-end
-
+obj.pixelshader("exposure_gain", "object", "object", { math.max(0, math.min(400, exposure)) / 100, 0, 0, 0 }, "copy", "clamp")
+obj.effect("色調補正", "明るさ", 0, "コントラスト", contrast, "色相", hue, "輝度", 200, "彩度", saturation, "ガンマ", gamma)
+if blur_amount > 0 then obj.effect("ぼかし", "範囲", blur_amount) end
 if fade_direction ~= 0 and fade_range > 0 then
-    obj.pixelshader(
-        "edge_fade", "object", "object",
-        {
-            fade_direction,
-            math.max(0.001, math.min(100, fade_range) / 100),
-            math.max(0, math.min(100, fade_softness) / 100),
-            0
-        },
-        "copy", "clamp"
-    )
+    obj.pixelshader("edge_fade", "object", "object", { fade_direction, math.max(0.001, math.min(100, fade_range) / 100), math.max(0, math.min(100, fade_softness) / 100), 0 }, "copy", "clamp")
 end
-
 obj.alpha = obj.alpha * math.max(0, math.min(100, reflection_strength)) / 100
-
-if mirror then
-    obj.ry = obj.ry + 180
-end
-
+if mirror then obj.ry = obj.ry + 180 end
 obj.setoption("blend", "screen")
-
 if math.abs(offset_x) > 0.0001 or math.abs(offset_y) > 0.0001 then
     -- obj.draw() skips filters placed after this script, so execute them first.
     obj.effect()
