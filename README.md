@@ -1,7 +1,7 @@
 # ReflectionOnPane
-
-<details>
-<summary><strong>日本語 - クリックして表示</strong></summary>
+<img width="1280" height="720" alt="Image" src="https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c" />
+<details open>
+<summary><strong>日本語　▲ 🌐 Switch Language</strong></summary>
 
 ## 概要
 
@@ -66,7 +66,7 @@ Xずれ（重影）または Yずれ（重影）を 0 以外にすると、元�
 </details>
 
 <details>
-<summary><strong>中文 - 点击查看</strong></summary>
+<summary><strong>中文</strong></summary>
 
 ## 概要
 
@@ -130,7 +130,7 @@ ReflectionOnPane 会先处理反射素材，再通过滤色（Screen）模式与
 </details>
 
 <details>
-<summary><strong>English - Click to view</strong></summary>
+<summary><strong>English</strong></summary>
 
 ## Overview
 
