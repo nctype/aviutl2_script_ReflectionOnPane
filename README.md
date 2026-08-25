@@ -1,5 +1,7 @@
 # ReflectionOnPane
-<img width="1280" height="720" alt="Image" src="https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c" />
+
+[![preview](https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c)](https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c)
+
 <details open>
 <summary><strong>日本語　▲ 🌐 Switch Language</strong></summary>
 
