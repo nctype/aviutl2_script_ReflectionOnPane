@@ -2,6 +2,8 @@
 
 [![preview](https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c)](https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c)
 
+紹介動画https://www.nicovideo.jp/watch/sm46728928
+
 <details open>
 <summary><strong>日本語　▲ 🌐 Switch Language</strong></summary>
 
