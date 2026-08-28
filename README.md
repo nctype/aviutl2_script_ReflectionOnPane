@@ -2,7 +2,9 @@
 
 [![preview](https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c)](https://github.com/user-attachments/assets/6252f7fc-26b5-4043-9d06-fa359ac92d8c)
 
-紹介動画https://www.nicovideo.jp/watch/sm46728928
+▶️ [紹介動画(ニコニコ動画)](https://www.nicovideo.jp/watch/sm46728928)
+
+▶️ [紹介動画(Twitter)](https://x.com/nyaarara/status/2093126481790607818)
 
 <details open>
 <summary><strong>日本語　▲ 🌐 Switch Language</strong></summary>
@@ -72,6 +74,8 @@ Xずれ（二重反射）または Yずれ（二重反射）を 0 以外にす�
 <details>
 <summary><strong>中文</strong></summary>
 
+▶️ [介绍视频(BiliBili)](https://www.bilibili.com/video/BV1thhA6qEYX)
+
 ## 概要
 
 **ReflectionOnPane** 是用于 AviUtl2 的玻璃反射动画效果。  
@@ -135,6 +139,8 @@ ReflectionOnPane 会先处理反射素材，再通过滤色（Screen）模式与
 
 <details>
 <summary><strong>English</strong></summary>
+
+▶️ [Overview Video(Twitter)](https://x.com/nyaarara/status/2093126481790607818)
 
 ## Overview
 
